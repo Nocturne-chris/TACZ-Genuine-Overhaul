@@ -41,7 +41,7 @@
 ## 快速开始（开发者）
 
 ```bash
-git clone <your-repo>
-cd tacz-genuine-overhaul
+git clone https://github.com/Nocturne-chris/TACZ-Genuine-Overhaul.git
+cd TACZ-Genuine-Overhaul
 ./gradlew build
 ```
